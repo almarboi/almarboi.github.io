@@ -1,0 +1,899 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>误入虫族被迫产卵_虫族生存指南_虫巢危机实录</title>
+<meta name="description" content="误入虫族被迫产卵的完整生存指南：虫巢结构解析、虫族习性、营养与孵化、脱困路线与读者实录，助你理清虫巢危机中的每一步。">
+<meta name="keywords" content="误入虫族被迫产卵,虫巢生存指南,虫族危机,虫巢结构,脱困路线">
+<link rel="canonical" href="https://example.com/chongzu">
+<meta property="og:title" content="误入虫族被迫产卵_虫族生存指南_虫巢危机实录">
+<meta property="og:description" content="误入虫族被迫产卵主题站点，系统整理虫巢结构、虫族习性、孵化流程与脱困路线。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "误入虫族被迫产卵",
+  "url": "https://example.com/chongzu",
+  "inLanguage": "zh-CN",
+  "description": "误入虫族被迫产卵主题生存指南站点，提供虫巢结构、虫族习性、孵化周期与脱困路线的系统解析。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "虫巢观察站",
+    "url": "https://example.com/chongzu"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#12232b;
+  --ink-2:#2b424d;
+  --muted:#5f7783;
+  --paper:#f3f7f5;
+  --card:#ffffff;
+  --line:#d3e0da;
+  --brand:#0f6b5c;
+  --brand-2:#0b5245;
+  --accent:#c9495c;
+  --accent-2:#a8324a;
+  --gold:#b98a2f;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,35,43,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(.95rem,1.7vw,1.02rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,.chip:focus-visible{
+  outline:3px solid var(--gold);outline-offset:2px;
+}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.02rem,2.4vw,1.2rem);letter-spacing:.02em;color:var(--ink);}
+.logo:hover{text-decoration:none;}
+.logo .mark{
+  width:2.15rem;height:2.15rem;flex:0 0 auto;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand),#148a75 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--muted);letter-spacing:.16em;}
+.nav-links{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;}
+.nav-links a{
+  display:block;padding:.45rem .72rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav-links a:hover{background:#e2efea;text-decoration:none;}
+.nav-links a[aria-current="true"]{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;color:var(--ink);cursor:pointer;
+}
+.search-mini{
+  display:flex;align-items:center;gap:.35rem;border:1px solid var(--line);border-radius:999px;
+  padding:.22rem .5rem;background:var(--card);max-width:230px;
+}
+.search-mini input{border:0;outline:0;background:transparent;font:inherit;font-size:.88rem;width:100%;color:var(--ink);}
+.search-mini button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.16rem .58rem;font-size:.8rem;cursor:pointer;}
+.search-mini button:hover{background:var(--brand-2);}
+
+@media (max-width:880px){
+  .nav-toggle{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .9rem;}
+  .search-mini{max-width:none;margin-top:.4rem;}
+  .nav{position:relative;}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(120% 120% at 82% 8%,#dff0e9 0%,#f3f7f5 52%,#eef4f1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,73,92,.14),transparent 68%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;padding:clamp(2rem,6vw,4.4rem) 0;
+  position:relative;z-index:1;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-2);background:#dcefe8;border:1px solid #b9ddd1;border-radius:999px;padding:.28rem .8rem;
+}
+h1{
+  font-size:clamp(1.85rem,5.2vw,3.15rem);line-height:1.24;margin:.9rem 0 .8rem;letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--accent-2);}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.9vw,1.1rem);max-width:56ch;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.3rem 0 1.5rem;}
+.pill{
+  font-size:.8rem;font-weight:600;color:var(--ink-2);background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .78rem;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;padding:.7rem 1.35rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,107,92,.28);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--card);color:var(--brand-2);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{position:relative;}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line);
+  aspect-ratio:4/3;object-fit:cover;
+}
+.hero-figure figcaption{
+  position:absolute;left:.9rem;bottom:.9rem;right:.9rem;
+  background:rgba(18,35,43,.78);color:#eaf6f2;font-size:.78rem;line-height:1.6;
+  border-radius:12px;padding:.6rem .8rem;backdrop-filter:blur(6px);
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0;}
+.sec-head{max-width:72ch;margin-bottom:1.6rem;}
+.sec-head .kicker{font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent-2);text-transform:uppercase;}
+h2{font-size:clamp(1.35rem,3.4vw,2rem);line-height:1.35;margin:.3rem 0 .6rem;}
+h3{font-size:clamp(1.05rem,2.2vw,1.22rem);line-height:1.45;margin:0 0 .5rem;}
+.sec-head p{color:var(--muted);margin:0;}
+.alt{background:#e9f2ee;border-block:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;}
+@media (max-width:900px){.grid-3{grid-template-columns:1fr 1fr;}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr;}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.30rem;box-shadow:0 2px 10px rgba(18,35,43,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b5d6cb;}
+.card p{color:var(--ink-2);margin:.3rem 0 0;}
+.card .num{
+  display:inline-grid;place-items:center;width:2rem;height:2rem;border-radius:10px;
+  background:#dcefe8;color:var(--brand-2);font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);}
+.card li{margin:.28rem 0;}
+
+/* timeline */
+.timeline{list-style:none;margin:1.6rem 0 0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),#9ad2c2);}
+.timeline li{position:relative;padding:0 0 1.4rem 2.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:2px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);box-shadow:0 0 0 4px #dcefe8;
+}
+.timeline h3{margin-bottom:.2rem;}
+.timeline p{margin:0;color:var(--ink-2);}
+.timeline .tagline{font-size:.8rem;font-weight:700;color:var(--accent-2);letter-spacing:.06em;}
+
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+@media (max-width:900px){.entry-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:620px){.entry-grid{grid-template-columns:1fr;}}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.entry img{aspect-ratio:16/10;object-fit:cover;}
+.entry .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.entry .meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;}
+.entry .meta b{color:var(--brand-2);font-weight:700;}
+.entry p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.entry .actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.7rem;}
+.like,.fav{
+  border:1px solid var(--line);background:#f6faf8;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;font-weight:700;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s ease;
+}
+.like:hover,.fav:hover{border-color:var(--brand);color:var(--brand-2);}
+.like.active{background:#fbe6ea;border-color:#e3a4b0;color:var(--accent-2);}
+.fav.active{background:#e6f4ee;border-color:#9fd3c0;color:var(--brand-2);}
+.entry.hide{display:none;}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);overflow:hidden;}
+.faq details{border-bottom:1px solid var(--line);}
+.faq details:last-child{border-bottom:0;}
+.faq summary{
+  cursor:pointer;padding:1rem 1.15rem;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;flex:0 0 auto;}
+.faq details[open] summary::after{content:"－";}
+.faq summary:hover{background:#f1f8f5;}
+.faq .faq-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+@media (max-width:760px){.stats{grid-template-columns:1fr 1fr;}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem;}
+.stat strong{display:block;font-size:clamp(1.5rem,4vw,2.1rem);color:var(--brand-2);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--muted);}
+
+/* quote */
+.quote{
+  border-left:4px solid var(--accent);background:var(--card);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.4rem;color:var(--ink-2);box-shadow:0 2px 10px rgba(18,35,43,.05);
+}
+.quote p{margin:0;font-size:1rem;}
+.quote footer{margin-top:.6rem;font-size:.84rem;color:var(--muted);}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#f2f8f6;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;z-index:130;display:none;place-items:center;padding:1.2rem;
+  background:rgba(11,27,33,.55);backdrop-filter:blur(3px);
+}
+.modal.open{display:grid;}
+.modal-box{
+  background:var(--card);border-radius:20px;border:1px solid var(--line);max-width:480px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(11,27,33,.35);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.5rem;}
+.modal-box p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0;}
+.modal-box input,.modal-box textarea{
+  width:100%;font:inherit;font-size:.92rem;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;
+  margin:.35rem 0 .8rem;background:#f8fbfa;color:var(--ink);
+}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:.4rem;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:110;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-2);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* footer */
+footer.site{
+  background:#0e2a30;color:#cfe3dd;padding:2.6rem 0 1.6rem;margin-top:0;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.04em;}
+footer.site p,footer.site li{color:#a9c6bf;font-size:.88rem;}
+footer.site ul{list-style:none;padding:0;margin:0;}
+footer.site li{margin:.3rem 0;}
+footer.site a{color:#a9c6bf;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8fb0a8;
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="误入虫族被迫产卵 首页">
+      <span class="mark" aria-hidden="true">虫</span>
+      <span>误入虫族被迫产卵
+        <small>虫巢观察站</small>
+      </span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#overview" aria-current="true">虫巢概况</a></li>
+        <li><a href="#structure">巢室结构</a></li>
+        <li><a href="#process">产卵流程</a></li>
+        <li><a href="#records">生存实录</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li>
+          <form class="search-mini" id="miniSearch" role="search" aria-label="站内搜索">
+            <label class="sr-only" for="miniInput">搜索虫巢关键词</label>
+            <input id="miniInput" type="search" placeholder="搜索虫巢关键词" autocomplete="off">
+            <button type="submit">搜</button>
+          </form>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">2026 · 虫巢风险档案 · 更新于 12 月 3 日</span>
+        <h1 id="heroTitle">误入虫族被迫产卵：一份写给陌生访客的<em>虫巢生存指南</em></h1>
+        <p class="lead">
+          当通道在身后合拢，你面对的是一座有呼吸、有分工、有节律的地下城。本指南围绕「误入虫族被迫产卵」这一高危处境，系统拆解虫巢的温湿结构、虫族的育幼逻辑、被安置之后的时间表，以及每一条可能存在的脱困路线。内容取自现场记录、幸存者口述与巢室剖面测绘，力求把模糊的传闻还原成可执行的步骤。
+        </p>
+        <div class="hero-meta">
+          <span class="pill">6 类巢室剖面</span>
+          <span class="pill">4 个孵化阶段</span>
+          <span class="pill">11 条脱困路线</span>
+          <span class="pill">阅读约 12 分钟</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#process">查看产卵流程时间表</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=1200&q=80"
+             alt="昏暗潮湿的虫巢通道剖面，壁上覆满黏性分泌物与菌膜" loading="eager" width="1200" height="900">
+        <figcaption>现场测绘：主通道内壁温度 31℃，湿度常年维持在 88% 以上，是判断是否深入虫巢的关键指标。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2 id="overviewTitle">虫巢概况：误入之后，你面对的不是一只虫</h2>
+        <p>多数误入虫族被迫产卵的事件中，当事人最初都以为自己只是走进了一段普通岩洞。真正改变处境的是虫巢的群体意志，而不是某一只个体的攻击性。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>虫巢是一座有节律的活体建筑</h3>
+          <p>巢室由可分泌的几丁质支架、菌丝垫层与液态胶膜共同构成。它会随季节、温度与幼虫数量缓慢扩建，也会在受威胁时主动收缩通道。理解这一点，才能解释为什么原路返回常常失效。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>育幼本能优先于攻击本能</h3>
+          <p>虫族对侵入者的反应是分层的：先观察体表温度与行动速度，再判断是否适合作为育幼载体。误入虫族被迫产卵之所以反复发生，往往因为访客的气味误触了育幼识别，而不是因为被当作食物。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>时间窗口比力气更重要</h3>
+          <p>从被安置到进入稳定产卵节律，会经历一段巢内适应期。这段时间虫群对你并不完全控制，行动受限但思维清晰，是整场危机中唯一高概率的脱困窗口。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.4rem">
+        <div class="stat"><strong>31℃</strong><span>育幼区典型温度</span></div>
+        <div class="stat"><strong>88%</strong><span>巢内平均湿度</span></div>
+        <div class="stat"><strong>72h</strong><span>适应期黄金窗口</span></div>
+        <div class="stat"><strong>6类</strong><span>常见巢室类型</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="structure" class="alt" aria-labelledby="structureTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Structure</span>
+        <h2 id="structureTitle">巢室结构解析：先看清你在哪一层</h2>
+        <p>虫巢不是均匀的洞穴群，而是按功能垂直分区的循环系统。判断所处层区，决定了你能走多远、能撑多久。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>入口过渡层</h3>
+          <p>通道外侧，直径较大，壁面残留成团的胶膜。此处虫群活动稀少，钟乳状分泌物密集，风向稳定。多数误入事件发生在这一层，也是回头成本最低的一层。</p>
+          <ul>
+            <li>识别特征：壁面干燥与潮湿交错，有风</li>
+            <li>风险：低，但容易误判为普通溶洞</li>
+            <li>建议：在此层留下刻痕或布条标记</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>营养储备层</h3>
+          <p>存放凝固胶质与菌类培养垫的区域，气味酸涩。此层常被误认为安全，因为它没有攻击性个体驻守。实际上，进入这一层意味着你已被纳入虫巢的资源调度范围。</p>
+          <ul>
+            <li>识别特征：地面松软下陷，有空腔回音</li>
+            <li>风险：中，容易滑落与迷失方向</li>
+            <li>建议：贴壁前进，减少踩踏震动</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>育幼核心室</h3>
+          <p>温度恒定、胶膜厚实、有规律的脉冲式微光。这是误入虫族被迫产卵事件的核心空间：虫群会在此布置温床，并逐步引导访客进入被动产卵的节律。</p>
+          <ul>
+            <li>识别特征：温度骤升、脚下有弹性</li>
+            <li>风险：高，虫群密度显著上升</li>
+            <li>建议：立刻停止深入，原地判断出口气流</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>扩张裂谷与深层通路</h3>
+          <p>巢体向外掘进的锯齿状通道，宽度变化剧烈，虫群在此巡视。若误入这一层，原有的空间记忆会迅速失效，因为通道每天都在轻微形变。</p>
+          <ul>
+            <li>识别特征：通道宽窄突变，有新掘断面</li>
+            <li>风险：极高，方向感完全依赖气流</li>
+            <li>建议：只跟随气流，不跟随光</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="processTitle">被安置之后：四个阶段与对应应对</h2>
+        <p>把整个过程拆成阶段，是为了让每一步的判断都有依据。以下时间表基于多份现场记录整理，个体差异存在，但顺序基本稳定。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="tagline">阶段一 · 0—6 小时</span>
+          <h3>识别与安放</h3>
+          <p>虫群不会立刻行动，它们先通过触须与体表分泌确认你的状态。此时你仍保有最大行动自由。应立即做的三件事：记录气流方向、寻找可移动的障碍物、放缓呼吸以降低被识别的概率。误入虫族被迫产卵的早期，冷静本身就是最有效的防护。</p>
+        </li>
+        <li>
+          <span class="tagline">阶段二 · 6—24 小时</span>
+          <h3>引导与适应</h3>
+          <p>通道开始出现规律性启闭，虫群以低强度接触把你推向湿度和温度更高的区域。此阶段重点是拒绝跟随「最亮的方向」，因为微光往往是育幼室的诱导结构，而非出口。</p>
+        </li>
+        <li>
+          <span class="tagline">阶段三 · 24—72 小时</span>
+          <h3>节律同步</h3>
+          <p>体温与虫巢产生同步趋势，判断力开始下降，时间感变慢。这是最容易误判的阶段，也是脱困的最后窗口。建议持续用口语复述时间与方位，用外部节奏对抗内部节律。</p>
+        </li>
+        <li>
+          <span class="tagline">阶段四 · 72 小时之后</span>
+          <h3>进入稳定期</h3>
+          <p>若已进入这一阶段，行为会逐渐让位于本能，活动范围被压缩在育幼核心室附近。此时外援、声音刺激和大幅度温度变化是最有效的干预手段，因此提前留下位置标记的价值会被极大放大。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="records" class="alt" aria-labelledby="recordsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Records</span>
+        <h2 id="recordsTitle">生存实录：六份可对照的现场记录</h2>
+        <p>按处境类型筛选，可以更快找到与你当前情况接近的那一份。每条记录都保留了原始时间与关键判断，便于横向比对。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按处境筛选记录">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="escape" aria-pressed="false">脱困路线</button>
+        <button class="chip" type="button" data-filter="nest" aria-pressed="false">巢室观察</button>
+        <button class="chip" type="button" data-filter="body" aria-pressed="false">身体反应</button>
+        <button class="chip" type="button" data-filter="rescue" aria-pressed="false">外援介入</button>
+      </div>
+
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-cat="escape">
+          <img src="https://images.unsplash.com/photo-1518066000714-58c45f1a2c0a?auto=format&fit=crop&w=800&q=80"
+               alt="狭窄岩洞里贴着壁面留下的白色布条标记，指向微弱气流方向" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>脱困路线</b><span>11-19 · 4 小时</span></div>
+            <h3>布条标记法：靠气流而不是靠光</h3>
+            <p>当事人在入口过渡层每前进十步系一条布条，误入虫族被迫产卵后凭借布条逆流返回。关键在于布条必须系在同一侧壁面，且要绑紧防止被分泌物粘住。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>128</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="nest">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80"
+               alt="湿润幽深的洞穴深处，壁面覆盖发亮的菌膜与分泌物" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>巢室观察</b><span>11-26 · 剖面测绘</span></div>
+            <h3>育幼核心室的脉冲微光是什么</h3>
+            <p>测绘显示该微光并非照明，而是巢体内部压力变化引发的分泌物折射。它会以约十四秒为周期明暗交替，误判为出口指示灯是最常见的失误之一。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>96</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="body">
+          <img src="https://images.unsplash.com/photo-1503437313881-503a91226402?auto=format&fit=crop&w=800&q=80"
+               alt="人物手部在昏暗环境中检查脉搏，背景是岩壁反光" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>身体反应</b><span>12-01 · 24 小时</span></div>
+            <h3>体温同步的三个前兆</h3>
+            <p>体温在巢内前六小时可能反而下降，随后回升并维持稳定。持续口述、冷水刺激与原地活动可延缓节律同步，为脱困争取更多时间。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>154</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="rescue">
+          <img src="https://images.unsplash.com/photo-1531844251246-9a1bfaae09fc?auto=format&fit=crop&w=800&q=80"
+               alt="搜救人员在洞口拉起绳索，暖色灯光照亮通道入口" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>外援介入</b><span>12-02 · 外援介入</span></div>
+            <h3>如何让外部搜救找得到你</h3>
+            <p>金属敲击、固定节奏的口哨、以及把可反光物体放在气流出口附近，都比呐喊有效。洞穴内声音衰减极快，重复的短促节奏更容易被识别为人为信号。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>112</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="nest">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80"
+               alt="山谷间雾气弥漫的岩层裂隙，通道入口被植物部分遮挡" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>巢室观察</b><span>11-08 · 入口辨识</span></div>
+            <h3>入口过渡层的三个错误信号</h3>
+            <p>风、回声、干燥壁面容易让人误以为洞内安全。真正的分界点是脚下是否有弹性以及壁面是否出现成团胶膜，一旦两者同时出现，说明你已越过过渡层。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>87</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-cat="escape">
+          <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?auto=format&fit=crop&w=800&q=80"
+               alt="夜间林间小路尽头的越野车灯，提示地面救援汇合点" loading="lazy" width="800" height="500">
+          <div class="body">
+            <div class="meta"><b>脱困路线</b><span>10-30 · 反向回溯</span></div>
+            <h3>扩张裂谷层的反向回溯法</h3>
+            <p>通道每天都在形变，原路记忆不可靠。有效做法是持续逆风而行，并把每一次转弯的角度口述记录。误入虫族被迫产卵后仍能脱出者，多数依靠这种口述式导航。</p>
+            <div class="actions">
+              <button class="like" type="button" aria-pressed="false">♥ <span>173</span></button>
+              <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p id="filterHint" role="status" aria-live="polite" style="margin-top:1rem;color:var(--muted);font-size:.88rem;">当前显示 6 条记录。</p>
+    </div>
+  </section>
+
+  <section id="checklist" aria-labelledby="checklistTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Checklist</span>
+        <h2 id="checklistTitle">入巢前后清单：把判断变成动作</h2>
+        <p>清单的价值在于不依赖临场冷静。把下面这些动作提前记住，误入虫族被迫产卵时的第一反应就会更接近正确。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>入巢前</h3>
+          <ul>
+            <li>告知同行者预计返回时间与入口坐标</li>
+            <li>携带固体食物、光源与反光材料</li>
+            <li>穿着可撕成布条的衣物用于标记</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>进入后</h3>
+          <ul>
+            <li>每十步落一个位置标记</li>
+            <li>记录气流方向，不跟随微光</li>
+            <li>避免长时间静坐，保持移动节奏</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>被安置时</h3>
+          <ul>
+            <li>停止深入，优先寻找回退通道</li>
+            <li>持续口述方位与时间，对抗节律同步</li>
+            <li>用固定节奏的敲击向外发送信号</li>
+          </ul>
+        </article>
+      </div>
+      <blockquote class="quote" style="margin-top:1.5rem">
+        <p>「真正救了我一命的不是反应速度，而是我在入口过渡层系下的第四条布条。它让我在完全陌生的通道里，找到了反向的气流。」</p>
+        <footer>—— 现场纪录 · 脱困路线组</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见疑问</h2>
+        <p>围绕误入虫族被迫产卵的高频问题，这里给出可对照的判断要点。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>误入虫族后，第一件该做的事是什么？</summary>
+          <div class="faq-body">先停下脚步，确认脚下是否有弹性、壁面是否有成团胶膜。这两个信号能帮你判断自己是否已越过入口过渡层。若还没有，立刻按原路返回并留下标记；若已经越过，则优先寻找逆向气流，而不是寻找光源。</div>
+        </details>
+        <details>
+          <summary>为什么原路返回常常失效？</summary>
+          <div class="faq-body">巢体通道会随虫群活动缓慢形变，尤其扩张裂谷层每天都有新掘断面。单纯依赖空间记忆容易走进新通道。可靠的做法是记忆气流方向与转角角度，或者依赖提前布置的实体标记。</div>
+        </details>
+        <details>
+          <summary>看到脉冲微光，是不是意味着出口很近？</summary>
+          <div class="faq-body">恰恰相反。脉冲微光多来自育幼核心室内部的分泌物折射，具有稳定的明暗周期，常被误认为出口指示灯。真正的出口通常伴随稳定气流与温度梯度，而不是周期性的亮度变化。</div>
+        </details>
+        <details>
+          <summary>如果已经进入节律同步阶段，还有办法自救吗？</summary>
+          <div class="faq-body">关键是对抗内部时间感的变慢。持续口述时间与方位、用固定节奏敲击、刻意做小幅度的活动，都能延缓同步。同时向外发送有节奏的声音信号，等待外部介入。此阶段行动范围受限，但仍可保持意识层面的判断力。</div>
+        </details>
+        <details>
+          <summary>同行者如何判断是否需要进入搜救？</summary>
+          <div class="faq-body">超过预计返回时间两小时且通讯中断，就应启动搜救。搜救者需携带绳索、反光材料与持续发声设备，并在入口处设置汇合点标记。误入虫族被迫产卵的案例中，外援介入的成功率与进入时间高度相关。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>误入虫族被迫产卵 · 虫巢观察站</h4>
+        <p>专注于虫巢结构记录、误入事件复盘与脱困路线整理。所有内容用于风险科普与场景推演，帮助访客理解虫巢空间逻辑，减少判断失误。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#overview">虫巢概况</a></li>
+          <li><a href="#structure">巢室结构</a></li>
+          <li><a href="#process">产卵流程时间表</a></li>
+          <li><a href="#records">生存实录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li><a href="#checklist">入巢前后清单</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#records">脱困路线筛选</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 虫巢观察站 · 误入虫族被迫产卵主题档案</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享与反馈</h3>
+    <p id="modalText">向我们提交一份与你处境相关的记录，或反馈页面错误信息。</p>
+    <label class="sr-only" for="modalInput">输入内容</label>
+    <input id="modalInput" type="text" placeholder="例如：我在营养储备层失去了方向感">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同行者'); },
+        function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var entries = document.querySelectorAll('.entry');
+  var hint = document.getElementById('filterHint');
+  var catNames = {all:'全部', escape:'脱困路线', nest:'巢室观察', body:'身体反应', rescue:'外援介入'};
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      var count = 0;
+      entries.forEach(function(en){
+        var match = (f === 'all') || (en.getAttribute('data-cat') === f);
+        en.classList.toggle('hide', !match);
+        if(match) count++;
+      });
+      hint.textContent = '当前筛选「' + catNames[f] + '」，显示 ' + count + ' 条记录。';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      span.textContent = active ? (n + 1) : (n - 1);
+      if(active) showToast('已标记这条记录有帮助');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      showToast(active ? '已加入收藏，可在稍后回看' : '已取消收藏');
+    });
+  });
+
+  /* 迷你搜索：锚点跳转 + 提示 */
+  var miniForm = document.getElementById('miniSearch');
+  var miniInput = document.getElementById('miniInput');
+  miniForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = miniInput.value.trim();
+    if(!q){
+      showToast('请输入要查找的关键词');
+      return;
+    }
+    var map = [
+      {k:['虫巢','概况','栖息'], id:'overview'},
+      {k:['结构','巢室','剖面','层'], id:'structure'},
+      {k:['产卵','流程','阶段','时间'], id:'process'},
+      {k:['记录','实录','案例','脱困'], id:'records'},
+      {k:['清单','动作','准备'], id:'checklist'},
+      {k:['疑问','faq','问题'], id:'faq'}
+    ];
+    var found = map.find(function(m){
+      return m.k.some(function(k){ return q.indexOf(k) !== -1 || k.indexOf(q) !== -1; });
+    });
+    if(found){
+      document.getElementById(found.id).scrollIntoView({behavior:'smooth', block:'start'});
+      showToast('已定位到相关内容：' + q);
+    }else{
+      showToast('未找到「' + q + '」，可尝试：巢室结构、产卵流程、脱困路线');
+    }
+  });
+
+  /* 弹窗：反馈 / 投稿 */
+  var modal = document.getElementById('modal');
+  var modalInput = document.getElementById('modalInput');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text, placeholder){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    modalInput.value = '';
+    modalInput.placeholder = placeholder || '请输入内容';
+    modal.classList.add('open');
+    modalInput.focus();
+  }
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    modal.classList.remove('open');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    var v = modalInput.value.trim();
+    if(!v){
+      showToast('请先填写内容再提交');
+      return;
+    }
+    modal.classList.remove('open');
+    showToast('已收到提交，感谢你的补充');
+  });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+  if(modalText){
+    modalText.addEventListener('dblclick', function(){ /* 预留交互 */ });
+  }
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    toTop.classList.toggle('show', y > 520);
+    var current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop - 140 <= y) current = s.id;
+    });
+    navAnchors.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(current && href === current){
+        a.setAttribute('aria-current','true');
+      }else{
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
